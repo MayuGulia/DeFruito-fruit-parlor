@@ -1,0 +1,115 @@
+{
+  "theme_and_archetype": {
+    "theme": "LIGHT",
+    "archetype": "Archetype 1 (Organic & Earthy) + Archetype 5 (Jewel & Luxury)",
+    "description": "A premium local lifestyle brand aesthetic. It must feel like a boutique fruit experience brand, combining the freshness of nature with the elegance of a luxury boutique. Avoid generic franchise vibes."
+  },
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "Outfit",
+    "rules": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none font-medium",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium",
+      "h3": "text-2xl sm:text-3xl font-medium",
+      "body": "text-base sm:text-lg leading-relaxed text-opacity-80",
+      "labels": "text-xs tracking-[0.2em] uppercase font-bold",
+      "notes": "Do not exceed text-6xl. Use tracking-tight for all headings > 32px. Use Outfit for clean readability and Playfair Display for elegant, storytelling moments."
+    },
+    "font_setup": "Import via Google Fonts: 'Playfair Display' (400,500,600) and 'Outfit' (300,400,500)."
+  },
+  "color_palette": {
+    "primary": "#0F5A43",
+    "primary_light": "#157A5B",
+    "primary_dark": "#0A3B2C",
+    "accent": "#D4AF37",
+    "accent_muted": "#C5A059",
+    "background_light": "#FDFBF7",
+    "surface": "#FFFFFF",
+    "text_dark": "#0A2E22",
+    "text_light": "#FDFBF7",
+    "gifting_section_bg": "#0A3B2C",
+    "rules": {
+      "contrast": "Ensure minimum 4.5:1 for normal text. Use #0A2E22 on #FDFBF7 for body text.",
+      "accents": "Use #D4AF37 (Gold) sparingly for trust badges, highlight text, and premium CTAs.",
+      "gifting": "The Gifting Boutique section must invert to dark mode (#0A3B2C bg, #FDFBF7 text, #D4AF37 accents) to feel exclusive and expensive."
+    }
+  },
+  "layout_spacing": {
+    "philosophy": "Generous spacing. Allow the high-quality imagery and typography to breathe.",
+    "section_padding": "py-20 md:py-32",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "grids": {
+      "menu_bento": "grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
+      "gallery_masonry": "Columns: 1 on mobile, 2 on tablet, 3 on desktop. gap-4 md:gap-6."
+    },
+    "borders_and_radii": "Use rounded-2xl or rounded-3xl for soft elegance, or elegant subtle arches (rounded-t-full) for image containers."
+  },
+  "motion_and_interactions": {
+    "libraries": ["framer-motion", "lucide-react", "@phosphor-icons/react"],
+    "scroll_reveal": "Elements should gently fade in and translate up (y: 20 -> 0) as they enter the viewport. Stagger list items.",
+    "hover_effects": "Images scale up slightly (scale 1.05) within hidden overflow containers. Buttons should slightly lift (-translate-y-1) and increase shadow.",
+    "parallax": "Apply subtle parallax to the Hero image background and Gifting section background."
+  },
+  "components": {
+    "header": {
+      "style": "Glassmorphism",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#FDFBF7]/80 border-b border-[#0F5A43]/10",
+      "layout": "Logo centered or left. Nav links visible on desktop, hamburger on mobile. CTA 'Order on Swiggy' hidden on mobile header (moved to bottom bar)."
+    },
+    "hero": {
+      "layout": "Large emotional image overlay or split layout. Hero text must be massive Playfair Display.",
+      "overlay": "If text is over image, use bg-black/30 or a gradient overlay to ensure text contrast."
+    },
+    "mobile_bottom_cta": {
+      "style": "Fixed bottom bar on mobile viewports only.",
+      "classes": "fixed bottom-0 left-0 w-full z-50 bg-[#0F5A43] text-[#FDFBF7] flex justify-between items-center p-4 rounded-t-2xl shadow-[0_-10px_40px_rgba(0,0,0,0.2)] lg:hidden",
+      "content": "Two primary buttons: 'WhatsApp Us' (flex-1, green/gold accent) and 'Swiggy' (flex-1)."
+    },
+    "buttons": {
+      "primary": "bg-[#0F5A43] text-[#FDFBF7] hover:bg-[#157A5B] transition-colors rounded-full px-8 py-3 font-medium",
+      "accent": "bg-[#D4AF37] text-[#0A2E22] hover:bg-[#C5A059] transition-colors rounded-full px-8 py-3 font-medium",
+      "outline": "border border-[#0F5A43] text-[#0F5A43] hover:bg-[#0F5A43] hover:text-[#FDFBF7] rounded-full px-8 py-3 transition-all"
+    }
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.pexels.com/photos/17146376/pexels-photo-17146376.jpeg",
+      "description": "Vibrant citrus display with freshly squeezed orange juice in an elegant glass.",
+      "placement": "Hero background or split-right image"
+    },
+    "menu_juice_lab": {
+      "url": "https://images.pexels.com/photos/33789253/pexels-photo-33789253.jpeg",
+      "description": "Two glasses of fresh orange juice on a wooden tray with straws indoors.",
+      "placement": "Menu section - Juice Lab category card"
+    },
+    "menu_kulfi_creamery": {
+      "url": "https://images.pexels.com/photos/30569262/pexels-photo-30569262.jpeg",
+      "description": "Tempting fruit parfaits with strawberries and mangoes.",
+      "placement": "Menu section - Kulfi & Creamery category card"
+    },
+    "gifting_box": {
+      "url": "https://images.pexels.com/photos/6590916/pexels-photo-6590916.jpeg",
+      "description": "Fresh oranges, bananas, apples artfully arranged in a box.",
+      "placement": "Gifting Boutique Section main image"
+    },
+    "gallery_1": {
+      "url": "https://images.unsplash.com/photo-1758346970863-003d4f2491cf",
+      "description": "Dessert display case in a cozy cafe interior.",
+      "placement": "Gallery grid or About Us background"
+    },
+    "gallery_2": {
+      "url": "https://images.pexels.com/photos/36160361/pexels-photo-36160361.jpeg",
+      "description": "Top view of refreshing cold drinks with raspberries and a mango dessert on a wooden tray.",
+      "placement": "Gallery grid"
+    }
+  },
+  "testing": {
+    "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute. Use kebab-case, role-based. e.g., data-testid='hero-cta-button', data-testid='mobile-whatsapp-cta', data-testid='menu-category-card'."
+  },
+  "instructions_to_main_agent": [
+    "Strictly use Tailwind pure HTML for marketing layouts, avoid Shadcn structural components to keep the layout custom and asymmetrical.",
+    "Implement the 'Mobile Bottom CTA' purely for mobile breakpoints (lg:hidden). Ensure it doesn't overlap the footer content by adding bottom padding to the main wrapper.",
+    "For the Gifting Boutique section, force a dark theme inversion explicitly using bg-[#0A3B2C] and text-[#FDFBF7].",
+    "Use Phosphor icons (@phosphor-icons/react) for a premium, thin-line aesthetic."
+  ]
+}
